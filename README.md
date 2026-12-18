@@ -10,9 +10,17 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/deepmerge/)** | **[npm](https://www.npmjs.com/package/@stackline/deepmerge)** | **[Issues](https://github.com/alexandroit/stackline-deepmerge/issues)** | **[Repository](https://github.com/alexandroit/stackline-deepmerge)**
 
-**Current package version:** `1.1.2`
+**Current package version:** `1.1.3`
 
 ---
+
+## What's new in 1.1.3
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- Development and build dependencies moved to fixed releases: `cross-spawn` 7.1.2 (CVE-2026-137197, CVE-2026-137198), `glob` 14.0.9 (CVE-2026-137196), `minimatch` 11.0.18 (CVE-2026-140006, CVE-2026-140008).
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 7).
 
 ## Why this package?
 
@@ -59,7 +67,7 @@ circular references, and dozens of community requests remain open.
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/deepmerge@1.1.2` |
+| Package | `@stackline/deepmerge@1.1.3` |
 | Replaces | `deepmerge@4.x` |
 | Node.js runtime | `>=14.17.0` |
 | CommonJS / primary entry | `./dist/index.cjs` |

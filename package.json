@@ -1,6 +1,6 @@
 {
   "name": "@stackline/deepmerge",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "description": "Drop-in replacement for deepmerge 4 with CVE-2026-93753 fixed, cycle support, opt-in hardening, Map and Set merging, and array strategies. Zero dependencies; ESM, CommonJS, TypeScript, and browsers",
   "keywords": [
     "stackline",
@@ -111,7 +111,7 @@
     "typescript": "7.0.2"
   },
   "overrides": {
-    "glob@>=9 <14.0.3": "14.0.3",
-    "minimatch@>=7 <11.0.4": "11.0.4"
+    "glob@>=9 <14.0.9": "14.0.9",
+    "minimatch@>=7 <11.0.18": "11.0.18"
   }
 }
